@@ -215,11 +215,18 @@ model, model_metadata = load_model()
 feature_columns = model_metadata["feature_columns"]
 imputed_feature_columns = model_metadata["imputed_feature_columns"]
 
-st.sidebar.header("Flow data")
-uploaded_file = st.sidebar.file_uploader(
-    "Upload a flows CSV",
+st.subheader("Choose a CSV file from your device")
+st.markdown(
+    "Select a file using the picker below. If you leave it empty, the dashboard "
+    "uses the included `500flowstest.csv` sample."
+)
+uploaded_file = st.file_uploader(
+    "Choose flows CSV",
     type=["csv"],
-    help="Include every model feature column; labels are optional.",
+    help=(
+        "Browse your device and select a CSV. Include every model feature column; "
+        "the label column is optional."
+    ),
 )
 
 if uploaded_file is not None:

@@ -53,7 +53,7 @@ From the project directory, start Streamlit:
 python -m streamlit run app.py
 ```
 
-Open the local URL printed by Streamlit (usually `http://localhost:8501`). By default, the app classifies `500flowstest.csv` and shows its available ground-truth evaluation. To classify other data, upload a CSV containing all feature columns listed in `data/model_output/model_metadata.json`. The `label` column is optional; when present, the dashboard reports observed accuracy. Uploads are limited to 25 MB and 100,000 rows for local use.
+Open the local URL printed by Streamlit (usually `http://localhost:8501`). By default, the app classifies `500flowstest.csv` and shows its available ground-truth evaluation. To classify a file from your device, click **Choose flows CSV** near the top of the dashboard, browse to the CSV, and select it. The file must contain all feature columns listed in `data/model_output/model_metadata.json`; the `label` column is optional. When labels are present, the dashboard reports observed accuracy. Uploads are limited to 25 MB and 100,000 rows for local use.
 
 The dashboard offers filters for available protocol, service, state, attack-category, label, and predicted-label columns. Use **Prepare classified CSV** and **Download predictions** to export predictions for the complete input, regardless of the dashboard filters.
 
