@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.sparkStaging/
+metastore_db/
+.derby/
+*.pyc
+bigdatazip/unsw_nb15_raw.parquet
+bigdatazip/unsw_nb15_raw.parquet
+**/unsw_nb15_raw.parquet
